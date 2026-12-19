@@ -1,0 +1,14 @@
+check,value,limit,passed
+Pitch control: sum of player ownership = Spearman team control (150 passes),5.123168442611181e-05,≤ 0.001,True
+"Ownership sums to 1 in every cell (1,768 cells)",1.1102230246251565e-15,≤ 1e-09,True
+Voronoi limit: owner = nearest player (cells > 0.5 m from an edge),1.0,≥ 1.0,True
+xT is the resolvent of the move matrix: |x − (s + T x)|,2.220446049250313e-16,≤ 1e-12,True
+"xT values lie in [0, 1]: largest violation",0.0,≤ 0.0,True
+Collective xT = Σ individual xT,7.105427357601002e-15,≤ 1e-09,True
+Pressure = 1 − attacking control at the carrier,3.9811903773667723e-16,≤ 1e-09,True
+EPV = Σ per-player shares (all passes),4.440892098500626e-16,≤ 1e-09,True
+Observation mask is idempotent (O² = O),0.0,≤ 0.0,True
+Observation rank / K < 1 (hidden state is rank-deficient),0.16515837104072398,≤ 0.5,True
+Belief rows sum to 1,0.0,≤ 1e-09,True
+Compactness: trace of team covariance = mean individual term,0.0,≤ 1e-09,True
+Marking: soft-min → nearest defender as τ→0 (τ = 0.01 m),0.0,≤ 1e-06,True

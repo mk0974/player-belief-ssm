@@ -1,0 +1,122 @@
+{
+ "control": [
+  {
+   "model": "spearman",
+   "raw_log_loss": 0.27461,
+   "log_loss": 0.27155,
+   "brier": 0.0833,
+   "vs_spearman": null,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "model": "belief",
+   "raw_log_loss": 0.27603,
+   "log_loss": 0.27266,
+   "brier": 0.08376,
+   "vs_spearman": 0.00111,
+   "lo": -0.00051,
+   "hi": 0.00281
+  }
+ ],
+ "choice": [
+  {
+   "model": "uniform",
+   "passes": 1468,
+   "log_likelihood": -2.30259,
+   "top1": 0.1,
+   "vs_value": null,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "model": "value",
+   "passes": 1468,
+   "log_likelihood": -2.34971,
+   "top1": 0.11649,
+   "vs_value": null,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "model": "value + belief",
+   "passes": 1468,
+   "log_likelihood": -2.08316,
+   "top1": 0.19414,
+   "vs_value": 0.26656,
+   "lo": 0.23361,
+   "hi": 0.29791
+  }
+ ],
+ "epv": [
+  {
+   "passes": 1704,
+   "mean_epv": 0.13163,
+   "max_abs_share_error": 0.0,
+   "share_vs_removal_corr": 0.59814,
+   "defence_whole": -0.11943,
+   "defence_sum_single": -0.09425,
+   "single_over_whole": 0.78916
+  }
+ ],
+ "reaction": [
+  {
+   "outcome": "du10",
+   "units": 9460,
+   "unseen": 1628,
+   "seen_mean": 0.53283,
+   "unseen_mean": 0.29608,
+   "adjusted_effect": -0.17316,
+   "lo": -0.22486,
+   "hi": -0.11933,
+   "median_onset_seen": 0.7,
+   "median_onset_unseen": 0.8
+  },
+  {
+   "outcome": "reacted_1s",
+   "units": 9460,
+   "unseen": 1628,
+   "seen_mean": 0.29648,
+   "unseen_mean": 0.19533,
+   "adjusted_effect": -0.05982,
+   "lo": -0.08075,
+   "hi": -0.03914,
+   "median_onset_seen": 0.7,
+   "median_onset_unseen": 0.8
+  }
+ ],
+ "scan": [
+  {
+   "turns": 9497,
+   "informative": 9485,
+   "toward_more_missing_belief": 0.56658,
+   "lo": 0.55396,
+   "hi": 0.57844,
+   "toward_ball": 0.51966,
+   "disagree": 3979,
+   "belief_wins_when_disagree": 0.55592,
+   "belief_score": 0.56649,
+   "area_score": 0.5845,
+   "toward_ball_all": 0.51964,
+   "vs_area": -0.01801,
+   "area_lo": -0.0339,
+   "area_hi": -0.00304
+  }
+ ],
+ "localization": [
+  {
+   "pairs": 53986,
+   "belief_error_m": 1.65756,
+   "last_seen_error_m": 2.3575,
+   "uniform_error_m": 27.67169
+  }
+ ],
+ "shape": [
+  {
+   "players": 24089,
+   "teammates_held": 0.65431,
+   "median_centroid_error_m": 6.15298,
+   "p90_centroid_error_m": 14.52304
+  }
+ ]
+}

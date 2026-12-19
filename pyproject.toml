@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beliefssm"
+version = "0.1.0"
+description = "Player-belief state-space models: what each player can see and remember, inside pitch control, xT and EPV"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["kloppy>=3.19", "numpy>=1.26", "pandas>=2.1", "matplotlib>=3.8"]
+
+[tool.setuptools.package-data]
+beliefssm = ["explorer.html"]
